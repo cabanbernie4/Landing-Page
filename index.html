@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bernie Caban | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                MyPortfolio<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-background" id="heroBackground"></div>
+            <div class="hero-overlay"></div>
+
+            <div class="hero-inner">
+
+                <div class="hero-copy reveal">
+
+                    <p class="eyebrow">
+                        <span></span>
+                        WELCOME TO MY PORTFOLIO
+                    </p>
+
+                    <h1>
+                        Hello, I'm
+                        <span>Bernie Caban</span>
+                    </h1>
+
+                    <h2 class="typing-line">
+                        <span id="typing">Computer Science Student</span>
+                        <span class="typing-cursor">|</span>
+                    </h2>
+
+                    <p class="hero-description">
+                        I am a Computer Science student passionate about
+                        programming, web development, and technology.
+
+                        I enjoy creating responsive websites, designing
+                        user-friendly interfaces, and exploring new
+                        technologies to improve my skills.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="#skills" class="btn btn-primary">
+                            Explore My Skills
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                        <a href="#contact" class="btn btn-outline">
+                            Contact Me
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-profile reveal">
+
+                    <div class="profile-glow"></div>
+
+                    <img src="images/Bernie caban.png"
+                        class="profile-image"
+                        alt="Bernie Caban Profile Picture">
+
+                    <div class="profile-caption">
+                        <span class="status-dot"></span>
+                        Computer Science Student
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-controls">
+
+                <button class="arrow" id="prevBtn"
+                    aria-label="Previous background">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+
+                <div class="indicators" id="indicators">
+
+                    <button class="dot active"
+                        aria-label="Background 1"></button>
+
+                    <button class="dot"
+                        aria-label="Background 2"></button>
+
+                    <button class="dot"
+                        aria-label="Background 3"></button>
+
+                    <button class="dot"
+                        aria-label="Background 4"></button>
+
+                </div>
+
+                <button class="arrow" id="nextBtn"
+                    aria-label="Next background">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="section section-alt" id="skills">
+
+            <div class="section-heading reveal">
+
+                <p class="section-kicker">WHAT I CAN DO</p>
+
+                <h2>My <span>Skills</span></h2>
+
+                <p class="section-subtitle">
+                    Explore my technical and creative skills.
+                    Select a skill to view its proficiency percentage.
+                </p>
+
+            </div>
+
+
+            <div class="skills-layout">
+
+                <div class="skill-list reveal" id="skillList">
+
+                    <button class="skill-button active"
+                        data-skill="HTML"
+                        data-percent="85"
+                        data-status="Good foundation">
+
+                        <span class="skill-name">
+                            <i class="fab fa-html5"></i>
+                            HTML
+                        </span>
+
+                        <span class="skill-open">
+                            View <i class="fas fa-arrow-right"></i>
+                        </span>
+
+                    </button>
+
+
+                    <button class="skill-button"
+                        data-skill="CSS"
+                        data-percent="80"
+                        data-status="Good foundation">
+
+                        <span class="skill-name">
+                            <i class="fab fa-css3-alt"></i>
+                            CSS
+                        </span>
+
+                        <span class="skill-open">
+                            View <i class="fas fa-arrow-right"></i>
+                        </span>
+
+                    </button>
+
+
+                    <button class="skill-button"
+                        data-skill="JavaScript"
+                        data-percent="70"
+                        data-status="Developing">
+
+                        <span class="skill-name">
+                            <i class="fab fa-js"></i>
+                            JavaScript
+                        </span>
+
+                        <span class="skill-open">
+                            View <i class="fas fa-arrow-right"></i>
+                        </span>
+
+                    </button>
+
+
+                    <button class="skill-button"
+                        data-skill="Python"
+                        data-percent="80"
+                        data-status="Good foundation">
+
+                        <span class="skill-name">
+                            <i class="fab fa-python"></i>
+                            Python
+                        </span>
+
+                        <span class="skill-open">
+                            View <i class="fas fa-arrow-right"></i>
+                        </span>
+
+                    </button>
+
+
+                    <button class="skill-button"
+                        data-skill="C++"
+                        data-percent="65"
+                        data-status="Developing">
+
+                        <span class="skill-name">
+                            <i class="fas fa-code"></i>
+                            C++
+                        </span>
+
+                        <span class="skill-open">
+                            View <i class="fas fa-arrow-right"></i>
+                        </span>
+
+                    </button>
+
+
+                    <button class="skill-button"
+                        data-skill="UI/UX Design"
+                        data-percent="75"
+                        data-status="Growing confidence">
+
+                        <span class="skill-name">
+                            <i class="fas fa-pen-ruler"></i>
+                            UI/UX Design
+                        </span>
+
+                        <span class="skill-open">
+                            View <i class="fas fa-arrow-right"></i>
+                        </span>
+
+                    </button>
+
+
+                    <button class="skill-button"
+                        data-skill="Figma"
+                        data-percent="70"
+                        data-status="Developing">
+
+                        <span class="skill-name">
+                            <i class="fab fa-figma"></i>
+                            Figma
+                        </span>
+
+                        <span class="skill-open">
+                            View <i class="fas fa-arrow-right"></i>
+                        </span>
+
+                    </button>
+
+
+                    <button class="skill-button"
+                        data-skill="Problem Solving"
+                        data-percent="85"
+                        data-status="Strong interest">
+
+                        <span class="skill-name">
+                            <i class="fas fa-brain"></i>
+                            Problem Solving
+                        </span>
+
+                        <span class="skill-open">
+                            View <i class="fas fa-arrow-right"></i>
+                        </span>
+
+                    </button>
+
+                </div>
+
+                <div class="glass-card skill-monitor reveal">
+
+                    <p class="monitor-label">
+                        SKILL PERFORMANCE
+                    </p>
+
+                    <div class="skill-circle"
+                        id="skillCircle"
+                        style="--percent:85">
+
+                        <div class="circle-content">
+                            <strong id="skillPercentage">85%</strong>
+                            <span>Proficiency</span>
+                        </div>
+
+                    </div>
+
+                    <h3 id="selectedSkill">HTML</h3>
+
+                    <div class="progress-track">
+                        <div class="progress-bar"
+                            id="skillProgress"
+                            style="width:85%">
+                        </div>
+                    </div>
+
+                    <p class="monitor-status" id="skillStatus">
+                        Good foundation
+                    </p>
+
+                    <p class="skill-note">
+                        These percentages represent estimated
+                        personal proficiency levels.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section" id="projects">
+
+            <div class="section-heading reveal">
+
+                <p class="section-kicker">MY RECENT WORK</p>
+
+                <h2>My <span>Projects</span></h2>
+
+                <p class="section-subtitle">
+                    A collection of projects that demonstrate
+                    my learning and programming experience.
+                </p>
+
+            </div>
+
+
+            <div class="project-grid">
+
+                <article class="project-card glass-card reveal">
+
+                    <div class="project-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+
+                    <div class="project-content">
+
+                        <h3>Portfolio Website</h3>
+
+                        <p>
+                            A responsive personal portfolio website
+                            showcasing skills, projects, and contact
+                            information through a modern interface.
+                        </p>
+
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="project-card glass-card reveal">
+
+                    <div class="project-icon">
+                        <i class="fas fa-list-check"></i>
+                    </div>
+
+                    <div class="project-content">
+
+                        <h3>To-Do List</h3>
+
+                        <p>
+                            A task management application that allows
+                            users to add, delete, and manage their
+                            daily activities.
+                        </p>
+
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="project-card glass-card reveal">
+
+                    <div class="project-icon">
+                        <i class="fas fa-boxes-stacked"></i>
+                    </div>
+
+                    <div class="project-content">
+
+                        <h3>Inventory Management System</h3>
+
+                        <p>
+                            A Python-based application designed to
+                            manage inventory records, perform
+                            searching and sorting, and display
+                            inventory analytics.
+                        </p>
+
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>Streamlit</span>
+                            <span>JSON</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="section section-alt" id="contact">
+
+            <div class="section-heading reveal">
+
+                <p class="section-kicker">LET'S CONNECT</p>
+
+                <h2>Contact <span>Me</span></h2>
+
+                <p class="section-subtitle">
+                    Feel free to contact me for questions,
+                    collaborations, and opportunities.
+                </p>
+
+            </div>
+
+
+            <div class="contact-layout">
+
+                <div class="glass-card contact-info reveal">
+
+                    <h3>Let's Connect!</h3>
+
+                    <p>
+                        I am open to connecting with people,
+                        sharing ideas, learning new things,
+                        and exploring opportunities in technology.
+                    </p>
+
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>
+                            Email:
+                            <a href="mailto:bernie@gmail.com">
+                                bernie@gmail.com
+                            </a>
+                        </span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>Phone: +63 950 314 0358</span>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Computer Science Student</span>
+                    </div>
+
+                    <div class="social-links">
+
+                        <a href="https://www.facebook.com/"
+                            target="_blank" rel="noopener noreferrer"
+                            aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+
+                        <a href="https://github.com/"
+                            target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/"
+                            target="_blank" rel="noopener noreferrer"
+                            aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <form class="glass-card contact-form"
+                    id="contactForm">
+
+                    <label for="visitorName">Your Name</label>
+
+                    <input type="text"
+                        id="visitorName"
+                        placeholder="Enter your name"
+                        required>
+
+                    <label for="visitorEmail">Your Email</label>
+
+                    <input type="email"
+                        id="visitorEmail"
+                        placeholder="Enter your email"
+                        required>
+
+                    <label for="subject">Subject</label>
+
+                    <input type="text"
+                        id="subject"
+                        placeholder="Enter the subject"
+                        required>
+
+                    <label for="message">Message</label>
+
+                    <textarea id="message"
+                        rows="5"
+                        placeholder="Write your message..."
+                        required></textarea>
+
+                    <button type="submit" class="btn btn-primary">
+                        Prepare Email
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+
+                    <p class="form-note">
+                        Your email application will open with
+                        your message prepared.
+                    </p>
+
+                    <p id="formFeedback"
+                        class="form-feedback"
+                        role="status">
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <a href="#home" class="footer-logo">
+            MyPortfolio<span>.</span>
+        </a>
+
+        <p>Designed and Developed by Bernie Caban</p>
+
+        <p>
+            © <span id="year">2026</span> All Rights Reserved.
+        </p>
+
+        <a href="#home" class="footer-top">
+            Back to Top ↑
+        </a>
+
+    </footer>
+
+    <button id="topBtn" class="back-top"
+        aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+</body>
+</html>
